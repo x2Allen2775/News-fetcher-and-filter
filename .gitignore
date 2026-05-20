@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Database
+*.db
+*.sqlite3
+news_cache.db
+
+# Planning & System
+implementation_plan.md
+task.md
+walkthrough.md
+.DS_Store
+.idea/
+.vscode/

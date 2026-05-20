@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+transformers
+torch
+spacy
+requests
+python-dotenv
+apscheduler
+pydantic
